@@ -28,6 +28,7 @@
                 <li><a href="https://github.com/Habetyan" rel="me noopener">github.com/Habetyan</a></li>
                 <li><a href="https://www.linkedin.com/in/habetyan" rel="me noopener">linkedin.com/in/habetyan</a></li>
                 <li><a href="https://huggingface.co/artush-habetyan" rel="me noopener">huggingface.co/artush-habetyan</a></li>
+                <li><a href="https://scholar.google.com/citations?user=f0zAxe0AAAAJ&amp;hl=en" rel="me noopener">Google Scholar</a></li>
                 <li class="no-print"><a href="Artush_Habetyan_CV.pdf">Download CV (PDF)</a></li>
             </ul>
 
@@ -42,7 +43,7 @@
                         <h2 class="work-title">Grich-S <span class="work-kind">Armenian punctuation restoration</span></h2>
                         <button type="button" class="next no-print" data-role="next" hidden>Another example <span class="count" data-role="count">1 of 5</span></button>
                     </figcaption>
-                    <p class="work-note">A 50&nbsp;MB model that runs on a phone. Ranked #1 on the public ArmBench leaderboard, ahead of GPT-5.2 Pro and Gemini 3 Pro.</p>
+                    <p class="work-note">A 47.8M-parameter model that runs on a phone. Ranked #1 on the public ArmBench leaderboard, ahead of GPT-5.2 Pro and Gemini 3 Pro.</p>
                     <p class="specimen-tag">Without punctuation</p>
                     <p class="specimen-text is-raw" lang="hy" data-role="input">բարև Անի ջան ինչպես ես</p>
                     <p class="specimen-tag">Restored by Grich-S</p>
@@ -77,12 +78,12 @@
                     </div>
                     <p class="where">Upwork and direct clients, remote</p>
                     <ul>
-                        <li>Fine-tuned LLMs for client summarization, information-extraction and content-generation tasks.</li>
-                        <li>Built retrieval-augmented (RAG) assistants that answer from client documents and external APIs, served through Gradio and chat front ends.</li>
-                        <li>Built document-parsing and information-extraction pipelines: PDF parsing, skill and entity extraction, and structured output validated with Pydantic.</li>
-                        <li>Built and deployed predictive models behind web applications (FastAPI, Streamlit, Gradio).</li>
-                        <li>Collected and cleaned custom datasets with Scrapy and BeautifulSoup, and built ETL pipelines for downstream analysis.</li>
-                        <li>Designed and analysed A/B tests for web pages and apps.</li>
+                        <li>Built and fine-tuned domain-adapted LLMs for internal knowledge assistants used by support and operations teams. The assistants answered questions from private company documents and cut agents' average response time by about 40%.</li>
+                        <li>Designed multi-step agent workflows (tool calling, memory, verification) that automated repetitive text processing such as contract clause checking, meeting-note structuring and compliance flagging.</li>
+                        <li>Applied knowledge distillation to transfer capabilities from large frontier models into much smaller specialized models, cutting inference cost and latency while keeping most of the original quality in production.</li>
+                        <li>Cut inference cost for high-volume systems by pairing smaller fine-tuned models with routing to larger models only when confidence was low, which reduced monthly API spend by more than half for two clients.</li>
+                        <li>Developed evaluation pipelines that combine automated metrics with lightweight human review, so clients could track answer quality and hallucination rate after deployment.</li>
+                        <li>Delivered complete solutions from data preparation through FastAPI deployment, monitoring and documentation, usually as the sole ML engineer on the project.</li>
                     </ul>
                 </article>
             </div>
@@ -154,7 +155,7 @@
                                 <span class="bar-more">Claude Opus 5.5: 129 errors, 92.5% of sentences fully correct</span>
                             </li>
                             <li tabindex="0" class="is-self" style="--v: 0.926">
-                                <span class="bar-name">Grich-S <span class="bar-note">50 MB, on-device</span></span>
+                                <span class="bar-name">Grich-S <span class="bar-note">47.8M params, on-device</span></span>
                                 <span class="bar-track"><span class="bar"></span><span class="bar-value">0.926</span></span>
                                 <span class="bar-more">Grich-S: 315 errors, 83.0% of sentences fully correct</span>
                             </li>
@@ -268,10 +269,16 @@
             <h2>Skills</h2>
             <div class="content">
                 <dl class="skills">
-                    <dt>ML and NLP</dt>
-                    <dd>PyTorch, PEFT (LoRA, QLoRA), seq2seq and pointer-generator models, LLM fine-tuning and evaluation, reinforcement fine-tuning (GRPO), RAG (FAISS, BM25)</dd>
-                    <dt>Deployment</dt>
-                    <dd>FastAPI, INT8 quantization, ONNX, on-device inference</dd>
+                    <dt>Core</dt>
+                    <dd>Python, PyTorch, transformer language models (encoders, encoder-decoders, small causal models), sequence tagging and copy mechanisms, statistics and experimental design</dd>
+                    <dt>LLM training</dt>
+                    <dd>Fine-tuning and post-training (LoRA, QLoRA), reinforcement fine-tuning (GRPO), knowledge distillation, pretraining from scratch (masked language modeling, replaced-token detection), synthetic data generation</dd>
+                    <dt>LLM applications</dt>
+                    <dd>Agents and tool use, retrieval and RAG (dense and sparse retrieval, embeddings)</dd>
+                    <dt>Evaluation</dt>
+                    <dd>Benchmark and test-set design, evaluation frameworks for LLMs, LLM-as-judge with human review, error analysis</dd>
+                    <dt>Production</dt>
+                    <dd>Taking models from prototype to production, inference optimization (INT8 quantization, model routing), on-device inference, FastAPI, testing and CI</dd>
                     <dt>Languages</dt>
                     <dd>Armenian (native), English (professional), Russian (professional)</dd>
                 </dl>

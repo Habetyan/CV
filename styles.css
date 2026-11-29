@@ -746,12 +746,12 @@ cite {
     }
 
     html {
-        font-size: 9.2pt;
+        font-size: 9pt;
     }
 
     body {
         font-size: 1rem;
-        line-height: 1.38;
+        line-height: 1.33;
     }
 
     .wrap {
@@ -843,7 +843,7 @@ cite {
     }
 
     .row {
-        padding-block: 0.8rem;
+        padding-block: 0.6rem;
     }
 
     h2 {
@@ -887,7 +887,7 @@ cite {
     }
 
     .entry + .entry {
-        margin-top: 0.85rem;
+        margin-top: 0.6rem;
     }
 
     .entry > p:not(.where) {
@@ -917,7 +917,9 @@ cite {
         font-size: 1rem;
     }
 
-    .specimen-inline figcaption {
+    /* The per-piece gate strip is for the screen; paper keeps input and output. */
+    .specimen-inline figcaption,
+    .pg-line {
         display: none;
     }
 
@@ -951,12 +953,20 @@ cite {
         font-size: 0.8rem;
     }
 
+    /* The chart's footnote is on the web page and the dataset card. */
     .chart-note {
-        margin-top: 0.35rem;
+        display: none;
+    }
+
+    /* On paper each skill group sits on one row: name left, items right. */
+    .skills {
+        display: grid;
+        grid-template-columns: 10.5rem minmax(0, 1fr);
+        gap: 0.3rem 0.9rem;
     }
 
     .skills dd + dt {
-        margin-top: 0.4rem;
+        margin-top: 0;
     }
 
     .footer {
