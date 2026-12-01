@@ -658,6 +658,11 @@ cite {
     color: var(--muted);
 }
 
+/* Shown only on paper: the address of this page. */
+.print-only {
+    display: none;
+}
+
 /* Narrow screens: labels move above their content. */
 
 @media screen and (max-width: 46rem) {
@@ -795,38 +800,18 @@ cite {
         margin-top: 0.3rem;
     }
 
+    /* The PDF is the plain CV: the two-model showcase stays on the website,
+       which the contact row links to. */
     .showcase {
-        margin-top: 0.8rem;
-    }
-
-    .work {
-        padding: 0.6rem 1.2rem 0 0;
-    }
-
-    .work + .work {
-        padding: 0.6rem 0 0 1.2rem;
-    }
-
-    .work-title {
-        font-size: 1.05rem;
-    }
-
-    .work-kind,
-    .work-note {
-        font-size: 0.9rem;
-        line-height: 1.38;
-    }
-
-    .work-note {
-        margin-top: 0.25rem;
-    }
-
-    /* On paper the header keeps the two models as headlines; their worked
-       examples are in the project entries below. */
-    .work .specimen-tag,
-    .work .specimen-text,
-    .work-foot {
         display: none;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    .row:first-child {
+        border-top: 1px solid var(--rule);
     }
 
     .specimen-line + .specimen-line {
@@ -953,9 +938,8 @@ cite {
         font-size: 0.8rem;
     }
 
-    /* The chart's footnote is on the web page and the dataset card. */
     .chart-note {
-        display: none;
+        margin-top: 0.35rem;
     }
 
     /* On paper each skill group sits on one row: name left, items right. */

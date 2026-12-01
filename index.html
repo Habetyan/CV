@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Artush Habetyan, NLP / Machine Learning Engineer</title>
-    <meta name="description" content="NLP/ML engineer in Yerevan specializing in fine-tuning language models, on-device optimization and production deployment. Built Grich-S, the #1 Armenian punctuation model on ArmBench, and Transcriptsmith, an ASR transcript formatter with a copy mechanism.">
+    <title>Artush Habetyan, NLP / LLM Engineer</title>
+    <meta name="description" content="NLP/LLM engineer in Yerevan who trains, fine-tunes and ships language models. Built Grich-S, an on-device Armenian punctuation model level with Claude Sonnet 5.5, and Transcriptsmith, an ASR transcript formatter with a copy mechanism.">
     <meta name="author" content="Artush Habetyan">
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="Artush Habetyan, NLP / Machine Learning Engineer">
-    <meta property="og:description" content="Fine-tuning language models, on-device optimization and production deployment. Built Grich-S, the #1 Armenian punctuation model on ArmBench, and Transcriptsmith, an ASR transcript formatter. Best Paper Award, IEEE CODASSCA 2026.">
+    <meta property="og:title" content="Artush Habetyan, NLP / LLM Engineer">
+    <meta property="og:description" content="NLP/LLM engineer who trains, fine-tunes and ships language models. Built Grich-S, an on-device Armenian punctuation model level with Claude Sonnet 5.5, and Transcriptsmith, an ASR transcript formatter. Best Paper Award, IEEE CODASSCA 2026.">
     <meta property="og:url" content="https://habetyan.github.io/CV/">
     <link rel="canonical" href="https://habetyan.github.io/CV/">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b2440'/%3E%3Ccircle cx='16' cy='10.5' r='3.4' fill='%23f0688c'/%3E%3Ccircle cx='16' cy='21.5' r='3.4' fill='%23f0688c'/%3E%3C/svg%3E">
@@ -21,10 +21,11 @@
     <header class="masthead">
         <div class="wrap">
             <h1>Artush Habetyan</h1>
-            <p class="role">NLP / Machine Learning Engineer <span class="place">Yerevan, Armenia</span></p>
+            <p class="role">NLP / LLM Engineer <span class="place">Yerevan, Armenia</span></p>
             <ul class="contacts">
                 <li><a href="mailto:work.habetyan@gmail.com">work.habetyan@gmail.com</a></li>
                 <li><a href="tel:+37444990924">+374 44 990924</a></li>
+                <li class="print-only"><a href="https://habetyan.github.io/CV/">habetyan.github.io/CV</a></li>
                 <li><a href="https://github.com/Habetyan" rel="me noopener">github.com/Habetyan</a></li>
                 <li><a href="https://www.linkedin.com/in/habetyan" rel="me noopener">linkedin.com/in/habetyan</a></li>
                 <li><a href="https://huggingface.co/artush-habetyan" rel="me noopener">huggingface.co/artush-habetyan</a></li>
@@ -33,8 +34,8 @@
             </ul>
 
             <div class="intro" id="summary">
-                <p class="lead">NLP/ML engineer specializing in fine-tuning language models, on-device optimization and production deployment.</p>
-                <p>MSc in Applied Statistics and Data Science. Best Paper Award, IEEE CODASSCA 2026. 5+ years of freelance data science and model development for international clients.</p>
+                <p class="lead">NLP/LLM engineer with 5+ years of freelance model development for international clients, covering the full path from data and training to evaluation and production.</p>
+                <p>Focus areas: fine-tuning and distilling language models, retrieval and agent workflows, evaluation and benchmarking, and inference cost optimization. Releases work in the open: models, a benchmark, live demos and two IEEE papers. MSc in Applied Statistics and Data Science.</p>
             </div>
 
             <div class="showcase">
@@ -43,7 +44,7 @@
                         <h2 class="work-title">Grich-S <span class="work-kind">Armenian punctuation restoration</span></h2>
                         <button type="button" class="next no-print" data-role="next" hidden>Another example <span class="count" data-role="count">1 of 5</span></button>
                     </figcaption>
-                    <p class="work-note">A 47.8M-parameter model that runs on a phone. Ranked #1 on the public ArmBench leaderboard, ahead of GPT-5.2 Pro and Gemini 3 Pro.</p>
+                    <p class="work-note">A 47.8M-parameter model that runs on a phone, 23&nbsp;ms for a 30-word sentence. Level with Claude Sonnet 5.5 on three Armenian punctuation test sets.</p>
                     <p class="specimen-tag">Without punctuation</p>
                     <p class="specimen-text is-raw" lang="hy" data-role="input">բարև Անի ջան ինչպես ես</p>
                     <p class="specimen-tag">Restored by Grich-S</p>
@@ -56,12 +57,12 @@
                         <h2 class="work-title">Transcriptsmith <span class="work-kind">ASR transcript formatting</span></h2>
                         <button type="button" class="next no-print" data-role="next" hidden>Another example <span class="count" data-role="count">1 of 5</span></button>
                     </figcaption>
-                    <p class="work-note">flan-T5-XL with a copy gate that decides, piece by piece, whether to copy the input or write something new. MSc thesis; paper at IEEE CODASSCA 2026.</p>
+                    <p class="work-note">flan-T5-XL with a copy gate that decides, piece by piece, whether to copy the input or write something new. MSc thesis; first-author paper at IEEE CODASSCA 2026, Best Paper Award.</p>
                     <p class="specimen-tag">Raw speech-recognition output</p>
                     <p class="specimen-text is-raw" data-role="input">on may fifteenth twenty twenty four our team won the championship in london</p>
                     <p class="specimen-tag">Formatted by Transcriptsmith</p>
                     <p class="specimen-text" data-role="output" aria-live="polite"><span class="fix">On</span> <span class="fix">May</span> <span class="fix">15,</span> <span class="fix">2024,</span> our team won the championship in <span class="fix">London.</span></p>
-                    <p class="work-foot"><span>Recorded from the live demo.</span> <a href="https://huggingface.co/spaces/artush-habetyan/transcriptsmith" rel="noopener">Live demo</a> <a href="https://ieeexplore.ieee.org/document/11764086" rel="noopener">IEEE Xplore</a> <a href="papers/asr-transcript-formatting-copy-mechanism.pdf">Paper (PDF)</a></p>
+                    <p class="work-foot"><span>Recorded from the live demo.</span> <a href="https://huggingface.co/spaces/artush-habetyan/transcriptsmith" rel="noopener">Live demo</a> <a href="https://ieeexplore.ieee.org/document/11764086" rel="noopener">IEEE Xplore</a> <a href="https://habetyan.github.io/CV/papers/asr-transcript-formatting-copy-mechanism.pdf">Paper (PDF)</a></p>
                 </figure>
             </div>
         </div>
@@ -78,12 +79,12 @@
                     </div>
                     <p class="where">Upwork and direct clients, remote</p>
                     <ul>
-                        <li>Built and fine-tuned domain-adapted LLMs for internal knowledge assistants used by support and operations teams. The assistants answered questions from private company documents and cut agents' average response time by about 40%.</li>
-                        <li>Designed multi-step agent workflows (tool calling, memory, verification) that automated repetitive text processing such as contract clause checking, meeting-note structuring and compliance flagging.</li>
-                        <li>Applied knowledge distillation to transfer capabilities from large frontier models into much smaller specialized models, cutting inference cost and latency while keeping most of the original quality in production.</li>
-                        <li>Cut inference cost for high-volume systems by pairing smaller fine-tuned models with routing to larger models only when confidence was low, which reduced monthly API spend by more than half for two clients.</li>
-                        <li>Developed evaluation pipelines that combine automated metrics with lightweight human review, so clients could track answer quality and hallucination rate after deployment.</li>
-                        <li>Delivered complete solutions from data preparation through FastAPI deployment, monitoring and documentation, usually as the sole ML engineer on the project.</li>
+                        <li>Built and fine-tuned domain-adapted LLMs for internal knowledge assistants that answer support and operations questions from private company documents.</li>
+                        <li>Designed multi-step agent workflows (tool calling, memory, verification) to automate repetitive text processing such as contract clause checking, meeting-note structuring and compliance flagging.</li>
+                        <li>Distilled large frontier models into smaller specialized models to cut inference cost and latency.</li>
+                        <li>Reduced API spend on high-volume systems by pairing small fine-tuned models with routing to larger models only when confidence was low.</li>
+                        <li>Built evaluation pipelines that combine automated metrics with light human review, so clients could track answer quality and hallucination rate after deployment.</li>
+                        <li>Delivered projects end to end, from data preparation to FastAPI deployment, monitoring and documentation, usually as the sole ML engineer.</li>
                     </ul>
                 </article>
             </div>
@@ -121,8 +122,7 @@
             <h2>Publications and awards</h2>
             <div class="content">
                 <ul class="plain">
-                    <li><strong>Best Paper Award</strong>, IEEE CODASSCA 2026, Yerevan.</li>
-                    <li><strong>Artush Habetyan</strong>, Hrant Baloyan, Davit Karamyan. <cite>Formatting Speech Recognition Transcripts Using Encoder-Decoder Models with Copy Mechanism.</cite> IEEE CODASSCA 2026, pp. 95–100. <a href="https://ieeexplore.ieee.org/document/11764086" rel="noopener">IEEE Xplore</a> <a href="papers/asr-transcript-formatting-copy-mechanism.pdf">Authors' version (PDF)</a></li>
+                                        <li><strong>Artush Habetyan</strong>, Hrant Baloyan, Davit Karamyan. <cite>Formatting Speech Recognition Transcripts Using Encoder-Decoder Models with Copy Mechanism.</cite> IEEE CODASSCA 2026, pp. 95–100. <strong>Best Paper Award.</strong> <a href="https://ieeexplore.ieee.org/document/11764086" rel="noopener">IEEE Xplore</a> <a href="https://habetyan.github.io/CV/papers/asr-transcript-formatting-copy-mechanism.pdf">Authors' version (PDF)</a></li>
                     <li>Hrant Baloyan, <strong>Artush Habetyan</strong>, Davit Karamyan. <cite>Task-Conditioned Fine-Tuning of Small Language Models for ASR Transcript Formatting.</cite> IEEE CODASSCA 2026, pp. 272–276. <a href="https://ieeexplore.ieee.org/document/11763826" rel="noopener">IEEE Xplore</a></li>
                 </ul>
             </div>
@@ -138,15 +138,14 @@
                     </div>
                     <p class="where">Armenian punctuation restoration model</p>
                     <ul>
-                        <li>Trained a compact 47.8M-parameter encoder that tags every gap between two letters with an exact edit; a deterministic decoder writes the text and never changes a letter.</li>
+                        <li>Pre-trained a compact 47.8M-parameter encoder from scratch on Armenian text, then fine-tuned it to tag every gap between two letters with an exact edit; a deterministic decoder writes the text and never changes a letter.</li>
                         <li>Runs on-device: 49.8 MB as an 8-bit ONNX file, 23 ms for a 30-word sentence on a Pixel 7 inside an Android keyboard.</li>
-                        <li>Ranked #1 on the public ArmBench punctuation leaderboard (0.793), ahead of GPT-5.2 Pro (0.784) and Gemini 3 Pro (0.739).</li>
                         <li>Built HamaKet, a 1,144-sentence test set from the two Eastern Armenian Universal Dependencies treebanks, scored only where human editors, Claude and Gemini agree; 322 sentences were reviewed by a native speaker.</li>
-                        <li>On HamaKet, Grich-S scores F1 0.926: ahead of Claude Sonnet 5.5, Claude Haiku 5.5 and every public punctuation model, and behind only Claude Opus 5.5.</li>
+                        <li>Level with Claude Sonnet 5.5 on three test sets: F1 0.926 vs 0.919 on HamaKet, where Grich-S was adapted to the treebanks and the LLMs ran zero-shot, and 0.796 vs 0.802 on book dialogue and 0.860 vs 0.863 on FLORES-200, where no system was adapted. Claude Opus 5.5 leads on all three (0.970, 0.837, 0.881); the best public punctuation model trails (0.785, 0.510, 0.781).</li>
                         <li>Analysed errors by syntactic construction using Universal Dependencies trees; showed that clean consensus labels add +0.026 F1 with minutes of fine-tuning.</li>
                     </ul>
                     <figure class="chart">
-                        <figcaption class="chart-title">HamaKet test set, F1 over agreed marks</figcaption>
+                        <figcaption class="chart-title">Grich-S and other systems on the HamaKet test set, F1 over agreed marks</figcaption>
                         <p class="chart-hint no-print" aria-hidden="true">Hover or tap a row for its error count.</p>
                         <ol class="bars">
                             <li tabindex="0" style="--v: 0.970">
@@ -193,8 +192,8 @@
                     <div class="entry-head">
                         <h3>Formatting ASR transcripts with copy-augmented encoder-decoders</h3>
                     </div>
-                    <p class="where">MSc thesis, published at IEEE CODASSCA 2026.</p>
-                    <p class="links"><a href="https://huggingface.co/spaces/artush-habetyan/transcriptsmith" rel="noopener">Live demo</a> <a href="https://huggingface.co/artush-habetyan/transcriptsmith" rel="noopener">Model</a> <a href="https://ieeexplore.ieee.org/document/11764086" rel="noopener">IEEE Xplore</a> <a href="papers/asr-transcript-formatting-copy-mechanism.pdf">Paper (PDF)</a></p>
+                    <p class="where">MSc thesis, published at IEEE CODASSCA 2026 (Best Paper Award).</p>
+                    <p class="links"><a href="https://huggingface.co/spaces/artush-habetyan/transcriptsmith" rel="noopener">Live demo</a> <a href="https://huggingface.co/artush-habetyan/transcriptsmith" rel="noopener">Model</a> <a href="https://ieeexplore.ieee.org/document/11764086" rel="noopener">IEEE Xplore</a> <a href="https://habetyan.github.io/CV/papers/asr-transcript-formatting-copy-mechanism.pdf">Paper (PDF)</a></p>
                     <figure class="specimen specimen-inline" id="pg-demo">
                         <div class="pg-tabs no-print" role="group" aria-label="Task" data-role="tabs" hidden></div>
                         <div class="specimen-line">
@@ -235,7 +234,7 @@
                     </figure>
                     <ul>
                         <li>Added a position-aware pointer-generator gate (PG-pos) to flan-T5-XL fine-tuned with LoRA to restore punctuation, casing and formatting in raw ASR output.</li>
-                        <li>57.6% exact match and 0.0201 CER on a 3,965-sample benchmark.</li>
+                        <li>57.6% exact match (CER 0.0201) on a balanced 3,965-sample held-out benchmark, against 29.1% for leaving the input unchanged and 25.9% for zero-shot flan-T5-XL. A two-stage refinement on hard examples added the last 3.4 points and cut character error rate by about 13%.</li>
                     </ul>
                 </article>
 
@@ -259,7 +258,8 @@
                     <p class="where">Finds meaning changes between two versions of a document</p>
                     <ul>
                         <li>Aligns passages with MiniLM embeddings and lexical similarity, then uses bidirectional NLI with numeric, condition and actor guards to separate paraphrases from material edits.</li>
-                        <li>Runs on CPU with two small ONNX models, no API key or GPU, and shows the source evidence beside every finding.</li>
+                        <li>On seven annotated real documentation pages it reaches F1 0.76 for aligning changed passages and 0.75 for detecting material changes; the repo documents the failures, including a page it cannot handle.</li>
+                        <li>Runs on CPU with two small ONNX models, no API key or GPU, shows the source evidence beside every finding, and is tested in CI.</li>
                     </ul>
                 </article>
             </div>
@@ -274,11 +274,11 @@
                     <dt>LLM training</dt>
                     <dd>Fine-tuning and post-training (LoRA, QLoRA), reinforcement fine-tuning (GRPO), knowledge distillation, pretraining from scratch (masked language modeling, replaced-token detection), synthetic data generation</dd>
                     <dt>LLM applications</dt>
-                    <dd>Agents and tool use, retrieval and RAG (dense and sparse retrieval, embeddings)</dd>
+                    <dd>Agents and tool use (Google ADK), retrieval and RAG (dense and sparse retrieval, embeddings)</dd>
                     <dt>Evaluation</dt>
                     <dd>Benchmark and test-set design, evaluation frameworks for LLMs, LLM-as-judge with human review, error analysis</dd>
                     <dt>Production</dt>
-                    <dd>Taking models from prototype to production, inference optimization (INT8 quantization, model routing), on-device inference, FastAPI, testing and CI</dd>
+                    <dd>Taking models from prototype to production, inference optimization (INT8 quantization, model routing), FastAPI, testing and CI</dd>
                     <dt>Languages</dt>
                     <dd>Armenian (native), English (professional), Russian (professional)</dd>
                 </dl>
@@ -287,7 +287,7 @@
     </main>
 
     <footer class="wrap footer">
-        <p>© 2026 Artush Habetyan. Last updated November 2026. Example sentences from the HamaKet test set are CC BY-SA 4.0, from the UD_Armenian-ArmTDP and UD_Armenian-BSUT treebanks.</p>
+        <p>© 2026 Artush Habetyan. Last updated December 2026. Example sentences from the HamaKet test set are CC BY-SA 4.0, from the UD_Armenian-ArmTDP and UD_Armenian-BSUT treebanks.</p>
     </footer>
 
     <!-- Header examples: each "output" is a recorded Grich-S output, copied
@@ -458,11 +458,16 @@
                 var text = piece[0], p = piece[1], joined = piece[2];
                 var isGen = p >= 0.5;
                 if (k > 0 && !joined) outputEl.appendChild(document.createTextNode(' '));
+                var prev = outputEl.lastChild;
                 if (isGen) {
-                    var mark = document.createElement('span');
-                    mark.className = 'fix';
-                    mark.textContent = text;
-                    outputEl.appendChild(mark);
+                    if (joined && prev && prev.nodeType === 1 && prev.className === 'fix') {
+                        prev.textContent += text;
+                    } else {
+                        var mark = document.createElement('span');
+                        mark.className = 'fix';
+                        mark.textContent = text;
+                        outputEl.appendChild(mark);
+                    }
                     generated.push(text);
                 } else {
                     outputEl.appendChild(document.createTextNode(text));
