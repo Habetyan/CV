@@ -658,6 +658,22 @@ cite {
     color: var(--muted);
 }
 
+/* Clients inside the freelance role */
+.client {
+    margin-top: 1.1rem;
+}
+
+.client h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.client ul {
+    margin-top: 0.35rem;
+}
+
 /* Shown only on paper: the address of this page. */
 .print-only {
     display: none;
@@ -869,6 +885,19 @@ cite {
     .specimen-inline,
     .work {
         break-inside: avoid;
+    }
+
+    .client {
+        margin-top: 0.45rem;
+        break-inside: avoid;
+    }
+
+    .client h4 {
+        font-size: 0.98rem;
+    }
+
+    .client ul {
+        margin-top: 0.15rem;
     }
 
     .entry + .entry {

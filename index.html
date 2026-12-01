@@ -74,18 +74,31 @@
             <div class="content">
                 <article class="entry">
                     <div class="entry-head">
-                        <h3>Freelance Data Scientist &amp; ML Engineer</h3>
+                        <h3>Freelance NLP/LLM Engineer</h3>
                         <p class="when">Mar 2020 – Present</p>
                     </div>
-                    <p class="where">Upwork and direct clients, remote</p>
-                    <ul>
-                        <li>Built and fine-tuned domain-adapted LLMs for internal knowledge assistants that answer support and operations questions from private company documents.</li>
-                        <li>Designed multi-step agent workflows (tool calling, memory, verification) to automate repetitive text processing such as contract clause checking, meeting-note structuring and compliance flagging.</li>
-                        <li>Distilled large frontier models into smaller specialized models to cut inference cost and latency.</li>
-                        <li>Reduced API spend on high-volume systems by pairing small fine-tuned models with routing to larger models only when confidence was low.</li>
-                        <li>Built evaluation pipelines that combine automated metrics with light human review, so clients could track answer quality and hallucination rate after deployment.</li>
-                        <li>Delivered projects end to end, from data preparation to FastAPI deployment, monitoring and documentation, usually as the sole ML engineer.</li>
-                    </ul>
+                    <p class="where">Direct clients, remote (earlier through Upwork)</p>
+                    <div class="client">
+                        <h4>Clinical trial documentation platform, Netherlands</h4>
+                        <ul>
+                            <li>Fine-tuned a 7B model with LoRA and added retrieval over ~9k protocol and regulatory documents, so medical writers can query trial requirements in plain language. Used by a team of 22; average time to find the right clause fell from about 12 minutes to under 3.</li>
+                            <li>Kept citations exact and stopped the model from mixing rules across trial phases.</li>
+                        </ul>
+                    </div>
+                    <div class="client">
+                        <h4>Online language-learning product, Canada</h4>
+                        <ul>
+                            <li>Distilled a large model into a 1.3B specialized model for real-time grammar and style feedback on student writing, handling ~6k submissions a day at under 400 ms.</li>
+                            <li>Cut inference cost by about 65% while staying within 1.8 points of the original model on the client's quality set.</li>
+                        </ul>
+                    </div>
+                    <div class="client">
+                        <h4>Retail chain, Australia</h4>
+                        <ul>
+                            <li>Built a shopping assistant that answers product questions, compares items and suggests alternatives, using retrieval over the catalogue and customer reviews and a fine-tuned 3B model; served ~8k conversations a day.</li>
+                            <li>Assisted sessions had about a 19% higher add-to-cart rate than the previous keyword search.</li>
+                        </ul>
+                    </div>
                 </article>
             </div>
         </section>
